@@ -327,7 +327,7 @@ a {
 }
 
 .contact-section {
-    background-color: #2f3644;
+    background-color: var(--second-bg-color);
     padding: 60px;
     color: var(--text--color);
     font-family: Arial, Helvetica, sans-serif;
